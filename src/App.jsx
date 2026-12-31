@@ -9,11 +9,28 @@ import Welcome from "./components/Welcome";
 import { Greeting } from "./components/Greeting";
 import { CardWrapper } from "./components/CardWrapper";
 import { UserDetails } from "./components/UserDetails";
+import { ProductList } from "./components/ProductList";
+import { NameList } from "./components/NameList";
+import { Alert } from "./components/Alert";
+import { CustomButton } from "./components/CustomButton";
+import { Contact } from "./components/Contact";
+import { Newsletter } from "./components/NewsLetter";
+import { Menu } from "./components/Menu";
+import { Counter } from "./components/Counter";
 
 const App = () => {
   return (
     <div className="App">
-      <h1> User Details : </h1>
+      <Counter />
+      {/* <Menu /> */}
+      {/* <Contact />
+      <Newsletter /> */}
+      {/* <CustomButton /> */}
+      {/* <Alert>Your changes have been saved!</Alert> */}
+      {/* <Alert type="error">Something went wrong!</Alert> */}
+      {/* <NameList /> */}
+      {/* <ProductList /> */}
+      {/* <h1> User Details : </h1>
       <UserDetails name = "BruceWayne" isOnline={false} />
       <UserDetails name = "Batman" isOnline={true} />
       <CardWrapper title="User Profile">
@@ -36,7 +53,7 @@ const App = () => {
       <ContactForm />
       <CandidateProfile />
       <Hello />
-      <Button />
+      <Button /> */}
     </div>
   );
 };
